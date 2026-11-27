@@ -1,4 +1,4 @@
-# mediroza-penetration-test
+
 # Mediroza General Hospital – Penetration Testing Lab
 
 > **Training project:** WK4 Mediroza v1  
@@ -69,7 +69,3 @@ Use descriptive names, for example:
 ## Report
 The current report PDF is stored in `report/`. Update it after inserting the actual evidence and confirming all findings, filenames, impacts and severity ratings.
 
-## Suggested GitHub repository settings
-- Suggested name: `mediroza-penetration-test`
-- Suggested description: `WK4 Mediroza v1 authorised web application penetration testing lab and evidence portfolio`
-- Recommended visibility: **Private while evidence is being reviewed**. If you later make it public, publish only sanitised screenshots and a report with all sensitive details removed.
